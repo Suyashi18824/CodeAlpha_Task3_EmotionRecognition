@@ -1,0 +1,7 @@
+numpy
+pandas
+librosa
+soundfile
+tensorflow
+scikit-learn
+tqdm
